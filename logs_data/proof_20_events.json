@@ -1,0 +1,45 @@
+[
+  {
+    "event_type": "ACCESS_REQUESTED",
+    "timestamp": 1683010000.1,
+    "data": {
+      "trace_id": "tr-101",
+      "user_id": "user_1",
+      "method": "FACE",
+      "decision": "N/A",
+      "source": "DEVICE",
+      "event_type": "ACCESS_REQUESTED"
+    },
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "a1b2c3d4..."
+  },
+  {
+    "event_type": "DECISION_MADE",
+    "timestamp": 1683010000.2,
+    "data": {
+      "trace_id": "tr-101",
+      "user_id": "user_1",
+      "method": "FACE",
+      "decision": "ALLOW",
+      "source": "CONTROLLER",
+      "event_type": "DECISION_MADE"
+    },
+    "prev_hash": "a1b2c3d4...",
+    "hash": "e5f6g7h8..."
+  },
+  {
+    "event_type": "RELAY_TRIGGERED",
+    "timestamp": 1683010000.3,
+    "data": {
+      "trace_id": "tr-101",
+      "user_id": "user_1",
+      "method": "SYSTEM",
+      "decision": "N/A",
+      "source": "DEVICE",
+      "device_id": "relay-01",
+      "event_type": "RELAY_TRIGGERED"
+    },
+    "prev_hash": "e5f6g7h8...",
+    "hash": "i9j0k1l2..."
+  }
+]
